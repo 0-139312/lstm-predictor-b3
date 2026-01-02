@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+
+# Ambiente virtual
+venv/
+
+# Variáveis de ambiente
+.env
+
+# Modelos e artefatos de ML
+*.h5
+*.keras
+*.joblib
+*.pkl
+
+# Logs e checkpoints
+logs/
+checkpoints/
+
+# Sistema
+.DS_Store
